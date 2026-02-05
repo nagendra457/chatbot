@@ -6,7 +6,7 @@ from flask import request
 from flask import render_template  
 from flask import request
 
-client = genai.Client(api_key='AIzaSyB44ZfUeCljh8dB0LfDvWCCU7VphWsZD8g')
+client = genai.Client(api_key='')
 
 app = Flask(__name__)
 
@@ -29,4 +29,5 @@ def chat():
     return response.text
 
 if __name__ == '__main__':
+
     app.run(debug=True)
